@@ -7,7 +7,7 @@ shareable lot card.
 
 [Live app](https://soulbid.veithly.workers.dev) · [Architecture](docs/ARCHITECTURE.md) · [Cloudflare notes](docs/cloudflare-deployment.md)
 
-![SoulBid lot detail on desktop](docs/screenshots/lot-detail-desktop.png)
+![SoulBid home screen](docs/screenshots/01-home-desktop.png)
 
 ## Why It Exists
 
@@ -18,7 +18,7 @@ get roasted, then compare whose terrible sketch sold for the most.
 
 ## What It Does
 
-- Starts a one-minute drawing round from a mobile-first canvas.
+- Starts a one-minute drawing round from a responsive canvas.
 - Deals absurd prompts that are quick to understand and hard to draw cleanly.
 - Uses AI vision appraisal to produce a roast, price, tier, visual read, and
   share caption.
@@ -28,7 +28,11 @@ get roasted, then compare whose terrible sketch sold for the most.
 - Supports solo play, room play, joining a room, replaying, rebidding, and
   exporting a share card.
 
-![SoulBid lot detail on mobile](docs/screenshots/lot-detail-mobile.png)
+![SoulBid drawing arena](docs/screenshots/02-play-arena-desktop.png)
+
+![SoulBid lot reveal](docs/screenshots/03-lot-detail-desktop.png)
+
+![SoulBid auction wall](docs/screenshots/04-gallery-desktop.png)
 
 ## Core Flow
 
