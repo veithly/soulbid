@@ -1,0 +1,53 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+/build
+next-env.d.ts
+tsconfig.tsbuildinfo
+/.data/
+.omx/
+
+# env & secrets (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+
+# cloudflare / wrangler
+.wrangler/
+.open-next/
+.dev.vars
+
+# hackathon/private working files
+/pitch/
+/tmp/
+/docs/ui-mockups/
+SUBMISSION.md
+task_plan.md
+stack.lock.json
+AGENTS.md
+
+# misc
+.DS_Store
+*.pem
+*.mp4
+*.webm
+*.mp3
+*.wav
+*.srt
+*.vtt
+!/public/audio/*.mp3
+!/public/audio/*.wav
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
+
+# python tooling (asset cutout)
+__pycache__/
+*.pyc

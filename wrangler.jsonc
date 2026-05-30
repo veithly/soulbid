@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "soulbid",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-05-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "OPENAI_BASE_URL": "https://api.stepfun.com/v1",
+    "OPENAI_DEFAULT_MODEL": "step-3.7-flash",
+    "MIMO_TTS_BASE_URL": "https://api.xiaomimimo.com/v1",
+    "MIMO_TTS_MODEL": "mimo-v2.5-tts",
+    "MIMO_TTS_VOICE": "苏打"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SOULBID_KV",
+      "id": "6ad355614e904aef98c58079d1feba2c"
+    }
+  ]
+}
